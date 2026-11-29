@@ -222,7 +222,7 @@ ______AFF_______
 ==== BRI SPL VIDIO
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/BRI_Super_League_Indonesia.png" group-title="LIGA INDONESIA", BRI SUPER LEAGUE LIVE
+#EXTINF:-1 tvg-logo="https://shorturl.at/nhord" group-title="LIGA INDONESIA", BRI SUPER LEAGUE LIVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=016752bac004de54b7f7c6a5d037f4ec:c9c06ffb6f160e38305fa87ded56b761
@@ -231,7 +231,7 @@ https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/22207/res=1080p/file
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/BRI_Super_League_Indonesia.png" group-title="LIGA INDONESIA", BRI SUPER LEAGUE LIVE²
+#EXTINF:-1 tvg-logo="https://shorturl.at/nhord" group-title="LIGA INDONESIA", BRI SUPER LEAGUE LIVE²
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #
 
@@ -242,7 +242,7 @@ https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/22207/res=1080p/file
 
 === BRI SPL 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/BRI_Super_League_Indonesia.png" group-title="LIGA INDONESIA", BRI 1
+#EXTINF:-1 tvg-logo="https://shorturl.at/nhord" group-title="LIGA INDONESIA", BRI 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/Bpkmuchlas/iptv/refs/heads/main/Hazeng.m3u8
 
@@ -253,7 +253,7 @@ https://raw.githubusercontent.com/Bpkmuchlas/iptv/refs/heads/main/Hazeng.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/BRI_Super_League_Indonesia.png" group-title="LIGA INDONESIA", BRI 2
+#EXTINF:-1 tvg-logo="https://shorturl.at/nhord" group-title="LIGA INDONESIA", BRI 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=81dc256adac12db58a502742de75abb4:236057d85c7b92215485a52cee45b8b6

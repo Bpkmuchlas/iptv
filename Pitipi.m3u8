@@ -307,7 +307,7 @@ https://ratuvidio.adptv.workers.dev/index.mpd?id=6686&type=dash
 #https://cukimay.mahkotaiptv.workers.dev/play.mpd?id=6686&type=dash
 #https://aspaltvpasti.top/11111/6686.mpd
 
-#EXTINF:-1 tvg-id="Champions TV 3.id" tvg-logo="https://static.wikia.nocookie.net/dxs/images/1/19/Champions_TV_Logo_2021.png" group-title="SPORTS",ChampionsTV 3 ᴴᴰ
+#EXTINF:-1 tvg-id="Champions TV 3.id" tvg-logo="https://shorturl.at/REp0f" group-title="SPORTS",ChampionsTV 3 ᴴᴰ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #EXTVLCOPT:http-user-agent=VidioPlayer/4.3.0-WITH_ADS
 #KODIPROP:mimetype=application/dash+xml

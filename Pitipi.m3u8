@@ -156,17 +156,17 @@ https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=19046
 =====
 
 
-#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Moji_blue.svg/1200px-Moji_blue.svg.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", MOJI ᴴᴰ 
+#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://shorturl.at/VtEvq" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", MOJI ᴴᴰ 
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 http://cdn.nng.cloudns.us/live/m3u8/id/d4ff175b1e2d419.m3u8
 
 
-#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Moji_blue.svg/1200px-Moji_blue.svg.png" group-title="NASIONAL", MOJI ᴴᴰ Digital
+#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://shorturl.at/VtEvq" group-title="NASIONAL", MOJI ᴴᴰ Digital
 #EXTVLCOPT:http-user-agent=MPF_Players/537.36
 http://013tv.com:8080/F33848/cbd9779b/298550
 
 
-#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Moji_blue.svg/1200px-Moji_blue.svg.png" group-title="NASIONAL", MOJI ᴴᴰ vid
+#EXTINF:-1 tvg-id="Moji.id" tvg-logo="https://shorturl.at/VtEvq" group-title="NASIONAL", MOJI ᴴᴰ vid
 #EXTVLCOPT:http-user-agent=MPF_Players/537.36
 http://sansatplus.net:88/live/02029657539259/SE6JIYEDJIC91M4/694356.ts
 

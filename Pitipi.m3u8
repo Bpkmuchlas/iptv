@@ -117,7 +117,7 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
 
 
 
-#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_437.jpg" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", SCTV ᴴᴰ Digital 
+#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", SCTV ᴴᴰ Digital 
 #EXTVLCOPT:http-user-agent=MPF_Players/537.36
 https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/sctv.m3u8
 
@@ -616,7 +616,7 @@ http://hometv.biz.id:80/play/E4BSh-eTMsc07OXwIFkTWOAfvC7EtwjIHA4qhoe0VU0
 
 
 
-#EXTINF:-1 tvg-name="Sindo News - [Channel 434].id" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/8b87b060c72b157ad6ee4f1d2b025e31.png" group-title="NASIONAL;NEWS", SINDO NEWS ᴴᴰ
+#EXTINF:-1 tvg-name="Sindo News - [Channel 434].id" tvg-logo="https://shorturl.at/FFlKT" group-title="NASIONAL;NEWS", SINDO NEWS ᴴᴰ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8

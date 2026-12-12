@@ -186,9 +186,10 @@ http://forsattv.my.id/podi/vip.php/.mpd?id=8237&type=dash
 ====  VIDIO SPORT INDOSIAR 
 
 #EXTINF:-1 tvg-name="Indosiar.id" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ce86013bab079cc94d323717c9006e24.png" group-title="LIGA INDONESIA;SPORTS", INDOSIARᴴᴰ Live vidio
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+#EXTVLCOPT:http-origin=https://livetv.rkda.my.id
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://cdnb.rkda.my.id/t/ywnazmU-rn0UzIjKC3nSbg/1793462829/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=bri2&type=m3u8
 
 
 #EXTINF:-1 tvg-name="Indosiar.id" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ce86013bab079cc94d323717c9006e24.png" group-title="LIGA INDONESIA;SPORTS", INDOSIARᴴᴰ Live vidio²

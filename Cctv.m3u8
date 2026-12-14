@@ -41,11 +41,23 @@ https://stream.trenggalekkab.go.id/live/smil:cctv10_pasar_pon.smil/playlist.m3u8
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv12_taman_brawijaya.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", SUNGAI TEMON
+#EXTVLCOPT:http-user-agent=VLC/
+https://stream.trenggalekkab.go.id/live/smil:cctv18_sungai_temon.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN TAMAN
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv15_jembatan_tamanan.smil/playlist.m3u8
 
+
+#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN TAMANA
+#EXTVLCOPT:http-user-agent=VLC/
+https://stream.trenggalekkab.go.id/live/smil:cctv16_jembatan_ngasinan_timur.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", NGASINAN BARAT
+#EXTVLCOPT:http-user-agent=VLC/
+https://stream.trenggalekkab.go.id/live/smil:cctv17_jembatan_ngasinan_barat.smil/playlist.m3u8
 
 
 #EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGADIRENGO 
@@ -59,9 +71,9 @@ https://stream.trenggalekkab.go.id/live/smil:cctv14_kecamatan_panggul.smil/playl
 
 
 
-
-
-
-
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", 
+#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JALAN RAYA TGK-PNRG
 #EXTVLCOPT:http-user-agent=VLC/
+https://stream.trenggalekkab.go.id/live/smil:cctv20_dermosari_tugu.smil/playlist.m3u8
+
+
+

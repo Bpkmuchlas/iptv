@@ -1,2 +1,5 @@
+
+#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGADIRENGO 
+#EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv19_ngadirenggo.smil/playlist.m3u8 200
 

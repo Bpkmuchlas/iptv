@@ -1,91 +1,91 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", PENDOPO TRENGGALEK
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", PENDOPO TRENGGALEK
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv2_pendopo.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", ALON-ALON SELATAN TIMUR
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", ALON-ALON SELATAN TIMUR
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv1_alon2_selatan_timur.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", ALON-ALON SELATAN BARAT
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", ALON-ALON SELATAN BARAT
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv9_alon2_selatan_barat.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", RKPD
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", RKPD
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv8_alon2_selatan.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", MASJID AGUNG 
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", MASJID AGUNG 
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv7_masjid_agung.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", ALON-ALON UTARA
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", ALON-ALON UTARA
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv11_alon2_utara.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", PASAR SORE
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", PASAR SORE
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv5_pasar_sore.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", DINAS PTSP
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", DINAS PTSP
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv6_ptsp.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", PASAR PON
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", PASAR PON
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv10_pasar_pon.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", PERTIGAAN BRAWIJAYA
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", PERTIGAAN BRAWIJAYA
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv12_taman_brawijaya.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", SUNGAI TEMON
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", SUNGAI TEMON
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv18_sungai_temon.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN TAMAN
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", JEMBATAN TAMAN
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv15_jembatan_tamanan.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGASINAN TIMUR
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGASINAN TIMUR
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv16_jembatan_ngasinan_timur.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGASINAN BARAT
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGASINAN BARAT
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv17_jembatan_ngasinan_barat.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="CCTV" group-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGADIRENGO 
+#EXTINF:-1 tvg-name="CCTV" tvg-logo="" group-title="CCTV TRENGGALEK", JEMBATAN NGADIRENGO 
 #EXTVLCOPT:http-user-agent=VLC/
 https://stream.trenggalekkab.go.id/live/smil:cctv19_ngadirenggo.smil/playlist.m3u8
 

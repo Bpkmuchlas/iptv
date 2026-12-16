@@ -22,12 +22,17 @@ http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
 #EXTVLCOPT:http-user-agent=MPF_Players/537.36
 #http://sansatplus.net:88/live/02029657539259/SE6JIYEDJIC91M4/694349.ts
 
+
+
 #EXTINF:-1 tvg-name="Indosiar.id" tvg-logo="https://shorturl.at/xYeFO" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", INDOSIAR ᴴᴰ²
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/1053.m3u8
+
+
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/indosiar.m3u8
-
-
+#https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/indosiar.m3u8
 #https://cdnb.rkda.my.id/t/aRbf25C6v8pFqxapPxXv2g/1794141744/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
@@ -91,14 +96,16 @@ EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/
 ======
 
 
-#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", SCTV ᴴᴰ 
+#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-title="NASIONAL", SCTV ᴴᴰ 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/871.m3u8
+
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-user-agent=VidioPlayer/7.27.12
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-https://vidsemar.pages.dev/terraluna3/204.mpd
-
-
+#https://vidsemar.pages.dev/terraluna3/204.mpd
 
 EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
@@ -107,8 +114,8 @@ EXTVLCOPT:http-referrer=https://m.vidio.com/
 
 
 
-#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-logo="https://shorturl.at/M65LI" group-title="NASIONAL", SCTV ᴴᴰ²
-EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-title="NASIONAL", SCTV ᴴᴰ²
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -121,9 +128,12 @@ https://bandeltv.xyz/sc1980/2025/Kvision/Lama/mpd.php/.mpd?id=8
 
 
 #EXTINF:-1 tvg-name="SCTV.id" tvg-logo="https://shorturl.at/M65LI" group-logo="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flag_of_Indonesia.png" group-title="NASIONAL", SCTV ᴴᴰ Digital 
-#EXTVLCOPT:http-user-agent=MPF_Players/537.36
-https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/sctv.m3u8
-
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://123.253.54.61:8000/hls/a00c/index.m3u8
 
 
 
